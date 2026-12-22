@@ -98,6 +98,7 @@ CHANGELOG とリリースノートの日付は、release PR を最後に作り�
   - `Tests` フォルダを指定した `"exclude-paths"`
 - `.release-please-manifest.json` に `"0.0.0"` で登録する。
 - パッケージに空の `CHANGELOG.md` と、その `.meta` を追加する。
+- `.github/ISSUE_TEMPLATE/` の `bug_report.yml`、`feature_request.yml`、`question.yml` にある「Package」の選択肢に追加する（リリース前のパッケージは、リリースするまで追加しない）。
 
 ## 設定の注意
 
