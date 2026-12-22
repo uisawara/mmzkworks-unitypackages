@@ -1,0 +1,112 @@
+name: Bug report / 不具合報告
+description: Report something that is not working. / 期待どおりに動かないことを報告します。
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for the report. Please fill in the fields below so we can reproduce the problem.
+        ご報告ありがとうございます。再現できるよう、下の項目をご記入ください。
+
+  - type: dropdown
+    id: package
+    attributes:
+      label: Package / パッケージ
+      options:
+        - muAsmdefgraph
+        - muDashboard
+        - muDatastore
+        - muHierarchy
+        - muLogger
+        - muPrimitive
+        - muProject
+        - muRefgraph
+        - muSceneManager
+        - muShortcut
+        - muStorage
+        - muUnityExtensions
+        - muValidation
+        - Not sure / multiple packages（わからない / 複数）
+    validations:
+      required: true
+
+  - type: input
+    id: package-version
+    attributes:
+      label: Package version / パッケージのバージョン
+      description: Shown in the Package Manager window. / Package Manager ウィンドウで確認できます。
+      placeholder: e.g. 0.3.1
+    validations:
+      required: true
+
+  - type: input
+    id: unity-version
+    attributes:
+      label: Unity version / Unity のバージョン
+      placeholder: e.g. 2022.3.40f1, 6000.0.30f1
+    validations:
+      required: true
+
+  - type: dropdown
+    id: install-method
+    attributes:
+      label: Install method / 導入方法
+      options:
+        - OpenUPM
+        - Git URL
+        - Other / その他
+    validations:
+      required: false
+
+  - type: dropdown
+    id: os
+    attributes:
+      label: OS
+      options:
+        - Windows
+        - macOS
+        - Linux
+    validations:
+      required: false
+
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened / 何が起きたか
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce / 再現手順
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior / 期待した動作
+    validations:
+      required: false
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Console log / Console のログ
+      description: Paste errors or stack traces from the Console window. / Console ウィンドウのエラーやスタックトレースを貼り付けてください。
+      render: shell
+    validations:
+      required: false
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots / スクリーンショット
+      description: Drag and drop images here if they help. / 必要に応じて画像をドラッグ＆ドロップしてください。
+    validations:
+      required: false
