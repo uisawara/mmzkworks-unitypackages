@@ -1,0 +1,48 @@
+name: Question / 質問
+description: Ask how to use a package. / パッケージの使い方について質問します。
+labels: ["question"]
+body:
+  - type: dropdown
+    id: package
+    attributes:
+      label: Package / パッケージ
+      options:
+        - muAsmdefgraph
+        - muDashboard
+        - muDatastore
+        - muHierarchy
+        - muLogger
+        - muPrimitive
+        - muProject
+        - muRefgraph
+        - muSceneManager
+        - muShortcut
+        - muStorage
+        - muUnityExtensions
+        - muValidation
+        - Not sure / multiple packages（わからない / 複数）
+    validations:
+      required: true
+
+  - type: textarea
+    id: question
+    attributes:
+      label: Question / 質問内容
+    validations:
+      required: true
+
+  - type: textarea
+    id: tried
+    attributes:
+      label: What you tried / 試したこと
+      description: Code, settings or README sections you already checked. / 試したコードや設定、確認した README の箇所など。
+    validations:
+      required: false
+
+  - type: input
+    id: unity-version
+    attributes:
+      label: Unity version / Unity のバージョン
+      placeholder: e.g. 2022.3.40f1
+    validations:
+      required: false

@@ -1,0 +1,47 @@
+name: Feature request / 機能要望
+description: Suggest a new feature or an improvement. / 新しい機能や改善を提案します。
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: package
+    attributes:
+      label: Package / パッケージ
+      options:
+        - muAsmdefgraph
+        - muDashboard
+        - muDatastore
+        - muHierarchy
+        - muLogger
+        - muPrimitive
+        - muProject
+        - muRefgraph
+        - muSceneManager
+        - muShortcut
+        - muStorage
+        - muUnityExtensions
+        - muValidation
+        - New package / 新しいパッケージの提案
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case / 困っていること・使う場面
+      description: What are you trying to do, and what gets in the way? / 何をしたいときに、何が不便ですか？
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution / 考えている解決策
+    validations:
+      required: false
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives tried / 代わりに試した方法
+    validations:
+      required: false
